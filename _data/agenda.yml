@@ -5,7 +5,7 @@
 events:
   - date: 2026-11-06
     time: "13:00"
-    title: Solo Recital
+    title: Recital
     venue: St James's Picadilly
     city: London
     programme:
@@ -15,10 +15,16 @@ events:
     link: ""
   - date: 2026-12-02
     time: "13:00"
-    title: Lunchtime Concert
+    title: Concert
     venue: Royal Scot's Club
     city: Edinburgh
-    programme:
-      - "Chopin: Cello Sonata, Op. 65"
+    programme: "Chopin: Cello Sonata, Op. 65"
     link: ""
     with: "Lottie Gorrie, cello"
+  - date: 2027-01-27
+    time: "13:00"
+    title: Recital
+    venue: St Mary Magdalene, Richmond
+    city: London
+    programme: []
+    link: ""

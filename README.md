@@ -30,13 +30,7 @@ This is a Jekyll-based personal website for a pianist, composer, and musical dir
 
 ## Contact form
 
-The form posts to FormSubmit and sends submissions to `hello@benditchan.com`. After deployment, submit the form once yourself and follow the activation link FormSubmit emails to that address. Until that first confirmation, messages will not be delivered normally.
-
 To use another form provider later, replace `contact_form_endpoint` in `_data/settings.yml`.
-
-## Maths
-
-The `maths.md` page introduces Bendit’s mathematical background and links to the complete local PDF archive in `assets/notes/`. Those PDFs are copied into the generated site automatically, so the new page does not depend on the old `blastzit.github.io` site.
 
 ## Agenda format
 
@@ -56,7 +50,3 @@ Each event in `_data/agenda.yml` uses this format:
 ```
 
 Use dates in `YYYY-MM-DD` format and quote times in 24-hour `HH:MM` format. Add each work as a separate item under `programme`; use `programme: []` when it is not yet announced. Use the optional `with` field for collaborators, an ensemble, or an orchestra. `time`, `with`, and `link` may be left blank or omitted.
-
-## Deployment
-
-This site is designed for GitHub Pages. Add your custom domain in GitHub settings and keep the `CNAME` file in the root of the published branch.

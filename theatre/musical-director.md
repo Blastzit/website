@@ -14,48 +14,23 @@ As a musical director, Bendit works with creative teams and performers from rehe
 <div class="credits-list">
   <article class="credit">
     <time class="credit-year" datetime="2026">2026</time>
-    <span class="credit-marker" aria-hidden="true"></span>
-    <div class="credit-details">
-      <h3><em>The 25th Annual Putnam County Spelling Bee</em></h3>
-      <p class="credit-role">Musical Director · Keyboard-Conductor</p>
-      <p class="credit-company">Imperial College Musical Theatre Society</p>
-    </div>
+    <span><strong>The 25th Annual Putnam County Spelling Bee</strong><small>Musical Director · Keyboard-Conductor · Imperial College MTSoc Studio Show</small></span>
   </article>
   <article class="credit">
     <time class="credit-year" datetime="2025">2025</time>
-    <span class="credit-marker" aria-hidden="true"></span>
-    <div class="credit-details">
-      <h3><em>DB Cooper: The Musical</em></h3>
-      <p class="credit-role">Composer · Orchestrator · Musical Director</p>
-      <p class="credit-company">Imperial College Musical Theatre Society · Original Show</p>
-    </div>
+    <span><strong>DB Cooper: The Musical</strong><small>Composer · Orchestrator · Musical Director · Imperial College MTSoc October Show</small></span>
   </article>
   <article class="credit">
     <time class="credit-year" datetime="2025">2025</time>
-    <span class="credit-marker" aria-hidden="true"></span>
-    <div class="credit-details">
-      <h3><em>Sidekicked</em></h3>
-      <p class="credit-role">Composer · Orchestrator · Musical Director</p>
-      <p class="credit-company">UCL InterACT Festival</p>
-    </div>
+    <span><strong>Sidekicked</strong><small>Composer · Orchestrator · Musical Director · UCL InterACT Festival</small></span>
   </article>
   <article class="credit">
     <time class="credit-year" datetime="2024">2024</time>
-    <span class="credit-marker" aria-hidden="true"></span>
-    <div class="credit-details">
-      <h3><em>Matilda</em></h3>
-      <p class="credit-role">Keys 1</p>
-      <p class="credit-company">Imperial College Musical Theatre Society · Music direction by Jack Bartlett</p>
-    </div>
+    <span><strong>Matilda</strong><small>Keys 1 · Imperial College MTSoc 24 · Music direction by Jack Bartlett</small></span>
   </article>
   <article class="credit">
     <time class="credit-year" datetime="2024">2024</time>
-    <span class="credit-marker" aria-hidden="true"></span>
-    <div class="credit-details">
-      <h3><em>Big Fish</em></h3>
-      <p class="credit-role">Keys 1 · Rehearsal Pianist</p>
-      <p class="credit-company">Imperial College Musical Theatre Society · Music direction by Naya Miah</p>
-    </div>
+    <span><strong>Big Fish</strong><small>Keys 1 · Rehearsal Pianist · Imperial College MTSoc Studio Show · Music direction by Naya Miah</small></span>
   </article>
 </div>
 

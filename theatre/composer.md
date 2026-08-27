@@ -14,21 +14,11 @@ Bendit develops music in conversation with directors, performers, and designers.
 <div class="credits-list">
   <article class="credit">
     <time class="credit-year" datetime="2025">2025</time>
-    <span class="credit-marker" aria-hidden="true"></span>
-    <div class="credit-details">
-      <h3><em>DB Cooper: The Musical</em></h3>
-      <p class="credit-role">Composer · Orchestrator · Musical Director</p>
-      <p class="credit-company">Imperial College Musical Theatre Society</p>
-    </div>
+    <span><strong>DB Cooper: The Musical</strong><small>Composer · Orchestrator · Musical Director · Imperial College MTSoc October Show</small></span>
   </article>
   <article class="credit">
     <time class="credit-year" datetime="2025">2025</time>
-    <span class="credit-marker" aria-hidden="true"></span>
-    <div class="credit-details">
-      <h3><em>Sidekicked</em></h3>
-      <p class="credit-role">Composer · Orchestrator · Musical Director</p>
-      <p class="credit-company">UCL InterACT Festival</p>
-    </div>
+    <span><strong>Sidekicked</strong><small>Composer · Orchestrator · Musical Director · UCL InterACT Festival</small></span>
   </article>
 </div>
 
