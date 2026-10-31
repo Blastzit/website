@@ -12,7 +12,15 @@ events:
       - "Bach: Toccata in C minor, BWV 911"
       - "Rachmaninoff: Études-Tableaux, Op. 39 (selection)"
       - "Chopin: Polonaise-fantasie, Op. 61"
-    link: ""
+    link: "https://www.sjp.org.uk/whats-on/bendit-chan-piano/"
+  - date: 2026-11-11
+    time: "12:30"
+    title: Recital
+    venue: St Botolph without Aldgate
+    city: London
+    programme:
+      - "Bach: Toccata in C minor, BWV 911"
+      - "Chopin: Polonaise-fantasie, Op. 61"
   - date: 2026-12-05
     time: "13:00"
     title: Concert
