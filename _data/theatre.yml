@@ -1,0 +1,57 @@
+# Keep credits most recent first. Add an optional link for tickets.
+- year: 2027
+  title: Ragtime
+  pages: [musical-director]
+  company: Cygnet Players
+  metadata:
+    - Assistant Musical Director
+  link: "https://www.cygnetplayers.com/box-office"
+
+- year: 2027
+  title: Chess
+  pages: [musical-director]
+  company: Wimbledon Light Opera Society (WLOS)
+  metadata:
+    - Assistant Musical Director
+  link: "https://www.wlos.org.uk/tickets"
+
+- year: 2027
+  title: Company
+  pages: [musical-director]
+  company: Guildhall MTSoc
+  metadata:
+    - Musical Director
+
+- year: 2026
+  title: The 25th Annual Putnam County Spelling Bee
+  pages: [musical-director]
+  company: Imperial College MTSoc
+  metadata:
+    - Musical Director
+    - Keyboard-Conductor
+
+- year: 2025
+  title: "DB Cooper: The Musical"
+  pages: [composer, musical-director]
+  company: Imperial College MTSoc
+  metadata:
+    - Composer
+    - Orchestrator
+    - Musical Director
+
+- year: 2025
+  title: Sidekicked
+  pages: [composer, musical-director]
+  company: UCL InterACT Festival
+  metadata:
+    - Composer
+    - Orchestrator
+    - Musical Director
+
+- year: 2024
+  title: Big Fish
+  pages: [musical-director]
+  company: Imperial College MTSoc
+  metadata:
+    - Keys 1
+    - Rehearsal Pianist

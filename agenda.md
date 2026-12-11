@@ -9,30 +9,35 @@ eyebrow: Performances and appearances
 {% if events.size > 0 %}
 <div class="timeline">
   {% for event in events %}
+  {% assign date = event.date | date: "%Y-%m-%d" %}
+  {% assign time = event.time | strip %}
+  {% assign venue = event.venue | strip %}
+  {% assign city = event.city | strip %}
+  {% assign link = event.link | strip %}
   <article class="timeline-event">
-    <time class="timeline-date" datetime="{{ event.date | date: '%Y-%m-%d' }}{% if event.time and event.time != '' %}T{{ event.time }}{% endif %}">
-      <span class="timeline-day">{{ event.date | date: "%d" }}</span>
-      <span class="timeline-month">{{ event.date | date: "%B" }}</span>
-      <span class="timeline-year">{{ event.date | date: "%Y" }}</span>
-      {% if event.time and event.time != "" %}<span class="timeline-time">{{ event.time }}</span>{% endif %}
+    <time class="timeline-date" datetime="{{ date }}{% if time != '' %}T{{ time | escape }}{% endif %}">
+      <span class="timeline-day">{{ date | date: "%d" }}</span>
+      <span class="timeline-month">{{ date | date: "%B" }}</span>
+      <span class="timeline-year">{{ date | date: "%Y" }}</span>
+      {% if time != "" %}<span class="timeline-time">{{ time | escape }}</span>{% endif %}
     </time>
     <div class="timeline-marker" aria-hidden="true"></div>
     <div class="timeline-details">
       <h2>{{ event.title }}</h2>
-      {% if event.venue != "" or event.city != "" %}
-      <p class="timeline-location">
-        {% if event.venue != "" %}{{ event.venue }}{% endif %}{% if event.venue != "" and event.city != "" %}<span aria-hidden="true"> · </span>{% endif %}{% if event.city != "" %}{{ event.city }}{% endif %}
+      {% if venue != "" or city != "" %}
+      <p class="timeline-location event-location">
+        {{ venue | escape }}{% if venue != "" and city != "" %}<span aria-hidden="true"> · </span>{% endif %}{{ city | escape }}
       </p>
       {% endif %}
       {% if event.with and event.with != "" %}
-      <p class="timeline-with"><span>With</span> {{ event.with }}</p>
+      <p class="timeline-with event-detail"><span>With</span> {{ event.with }}</p>
       {% endif %}
       {% if event.programme and event.programme.size > 0 %}
       <ul class="timeline-programme">
         {% for work in event.programme %}<li>{{ work }}</li>{% endfor %}
       </ul>
       {% endif %}
-      {% if event.link != "" %}<a class="text-link" href="{{ event.link }}" target="_blank" rel="noreferrer">Details <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>{% endif %}
+      {% if link != "" %}<a class="text-link" href="{{ link | relative_url | escape }}" target="_blank" rel="noreferrer">{{ event.link_label | default: "Details" | escape }} <span aria-hidden="true">&#x2197;&#xFE0E;</span></a>{% endif %}
     </div>
   </article>
   {% endfor %}

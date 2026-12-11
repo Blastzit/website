@@ -1,0 +1,33 @@
+<ul class="year-list" role="list">
+  {% for item in include.items %}
+  {% assign link = item.link | strip %}
+  {% assign company = item.company | strip %}
+  {% assign description = item.description %}
+  {% if item.metadata %}
+    {% assign description = item.metadata | join: " · " %}
+  {% endif %}
+  <li>
+    {% if link != "" %}
+    <a class="year-list-row" href="{{ link | relative_url | escape }}"{% if include.new_tab %} target="_blank" rel="noopener noreferrer"{% endif %}>
+    {% else %}
+    <div class="year-list-row">
+    {% endif %}
+      <span class="year-list-year">{{ item.year | escape }}</span>
+      <div class="year-list-content">
+        <h3 class="year-list-title">{{ item.title | escape }}</h3>
+        {% if company != "" %}
+        <div class="year-list-description event-location">{{ company | escape }}</div>
+        {% endif %}
+        {% if description and description != "" %}
+        <div class="year-list-description{% if item.metadata %} event-detail{% endif %}">{{ description | escape }}</div>
+        {% endif %}
+      </div>
+      {% if link != "" %}
+      <span class="role-arrow" aria-hidden="true">&#x2197;&#xFE0E;</span>
+    </a>
+    {% else %}
+    </div>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>

@@ -1,6 +1,6 @@
-# Add, remove, or reorder performances here.
+# Add or remove performances here. Agenda sorts by date.
 # Dates must use YYYY-MM-DD. Times use quoted 24-hour HH:MM format.
-# Leave optional fields blank if they are not needed.
+# Optional fields can be omitted.
 
 events:
   - date: 2027-01-27
@@ -15,5 +15,8 @@ events:
     title: Recital
     venue: Milton Court Concert Hall
     city: London
-    programme: []
+    programme:
+    - "Scriabin: Piano Sonata No. 9, Op. 68 \"Black Mass\""
+    - "Szymanowski: Métopes, Op. 29"
+    - "Medtner: Piano Sonata, Op. 25 No. 2 \"Night Wind\""
     link: ""

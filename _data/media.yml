@@ -1,0 +1,5 @@
+# Add videos in display order. For example:
+# - title: Recital at Milton Court
+#   youtube: "https://www.youtube.com/watch?v=VIDEO_ID"
+#   description: An optional caption.
+[]

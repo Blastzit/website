@@ -11,15 +11,7 @@ Bendit develops music in conversation with directors, performers, and designers.
 
 ## Selected credits
 
-<div class="credits-list">
-  <article class="credit">
-    <time class="credit-year" datetime="2025">2025</time>
-    <span><strong>DB Cooper: The Musical</strong><small>Composer · Orchestrator · Musical Director · Imperial College MTSoc October Show</small></span>
-  </article>
-  <article class="credit">
-    <time class="credit-year" datetime="2025">2025</time>
-    <span><strong>Sidekicked</strong><small>Composer · Orchestrator · Musical Director · UCL InterACT Festival</small></span>
-  </article>
-</div>
+{% assign credits = site.data.theatre | where_exp: "credit", "credit.pages contains 'composer'" %}
+{% include year-list.html items=credits %}
 
 <p class="page-action"><a class="text-link" href="{{ '/contact/' | relative_url }}">Discuss a composition project <span aria-hidden="true">&#x2197;&#xFE0E;</span></a></p>

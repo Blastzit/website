@@ -6,7 +6,17 @@ eyebrow: Listen and watch
 
 <p class="lead">Recordings, performances, and selected projects.</p>
 
-<!-- Add media links below. Example: -->
-<!-- - [Performance title](https://youtube.com/) — Live at Venue, 2026 -->
+{% capture video_cards %}
+{% for video in site.data.media %}
+  {% include youtube-video.html video=video %}
+{% endfor %}
+{% endcapture %}
+{% assign video_cards = video_cards | strip %}
 
+{% if video_cards != "" %}
+<div class="media-grid">
+{{ video_cards }}
+</div>
+{% else %}
 New recordings will be added here soon.
+{% endif %}

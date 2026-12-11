@@ -1,0 +1,42 @@
+{% assign video = include.video %}
+{% assign url = video.youtube | strip %}
+{% assign parts = url | split: "/" %}
+{% assign host = parts[2] | downcase %}
+{% assign video_id = "" %}
+{% case host %}
+  {% when "youtu.be" %}
+    {% assign video_id = parts[3] %}
+  {% when "youtube.com", "www.youtube.com", "m.youtube.com", "www.youtube-nocookie.com" %}
+    {% assign path = parts[3] | split: "?" | first %}
+    {% case path %}
+      {% when "watch" %}
+        {% assign params = url | split: "?" | last | split: "&" %}
+        {% for param in params %}
+          {% assign pair = param | split: "=" %}
+          {% if pair[0] == "v" %}
+            {% assign video_id = pair[1] %}
+            {% break %}
+          {% endif %}
+        {% endfor %}
+      {% when "shorts", "embed", "live" %}
+        {% assign video_id = parts[4] %}
+    {% endcase %}
+{% endcase %}
+{% assign video_id = video_id | split: "?" | first | split: "#" | first %}
+{% assign encoded_id = video_id | url_encode %}
+{% if video_id.size == 11 and video_id == encoded_id %}
+<article class="media-card">
+  <iframe class="media-player"
+    src="https://www.youtube-nocookie.com/embed/{{ video_id | escape }}"
+    title="{{ video.title | escape }}"
+    width="560" height="315"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; picture-in-picture"
+    allowfullscreen></iframe>
+  <h2>{{ video.title | escape }}</h2>
+  {% if video.description and video.description != "" %}
+  <p>{{ video.description | escape }}</p>
+  {% endif %}
+</article>
+{% endif %}

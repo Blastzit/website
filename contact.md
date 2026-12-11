@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Contact
-eyebrow: Booking and inquiries
+eyebrow: Bookings and enquiries
 ---
 
-For performances, commissions, collaborations, or other artistic enquiries, please get in touch below.
+For performances, commissions, collaborations, piano lessons or other enquiries, please get in touch below.
 
-<form class="contact-form" action="{{ site.data.settings.contact_form_endpoint }}" method="POST">
+<form id="enquiry-form" class="contact-form" action="{{ site.data.settings.contact_form_endpoint }}" method="POST">
   <input type="hidden" name="_subject" value="New enquiry from benditchan.com" />
   <input type="hidden" name="_template" value="table" />
   <input type="hidden" name="_next" value="{{ '/thanks/' | absolute_url }}" />
@@ -26,12 +26,13 @@ For performances, commissions, collaborations, or other artistic enquiries, plea
   </div>
 
   <label>
-    Inquiry type
+    Enquiry type
     <select name="inquiry_type">
       <option value="booking">Booking</option>
       <option value="collaboration">Collaboration</option>
       <option value="performance">Performance</option>
       <option value="media">Media / Press</option>
+      <option value="teaching">Teaching</option>
       <option value="other">Other</option>
     </select>
   </label>
@@ -45,3 +46,5 @@ For performances, commissions, collaborations, or other artistic enquiries, plea
 </form>
 
 <p class="form-note">Prefer email? <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+
+<script src="{{ '/assets/js/contact.js' | relative_url }}" defer></script>

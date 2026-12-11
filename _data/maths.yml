@@ -1,0 +1,24 @@
+- year: 2017
+  title: Local Fields
+  description: Incomplete notes from a high-school study of local fields with Mark Lau.
+  link: /assets/notes/local_fields.pdf
+
+- year: 2022
+  title: Linear Algebra
+  description: Notes for Imperial College London course M40003, covering linear algebra and related topics. Last updated 25 March 2022.
+  link: /assets/notes/lin_alg.pdf
+
+- year: 2023
+  title: Group Theory
+  description: Elementary group theory, drawing on several Imperial courses and books. Last updated 2 February 2023.
+  link: /assets/notes/group.pdf
+
+- year: 2022
+  title: "Algebraic Geometry I: Varieties"
+  description: Notes from a first study of algebraic geometry, created for a first-year UROP. Last updated 25 August 2022.
+  link: /assets/notes/alg_geom_varieties.pdf
+
+- year: 2021
+  title: "Algebraic Geometry II: Schemes"
+  description: An unfinished continuation into schemes, following Vakil and Hartshorne. Last updated 2 December 2021.
+  link: /assets/notes/alg_geom_schemes.pdf

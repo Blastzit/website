@@ -501,49 +501,6 @@ p {
   object-position: 12% center;
 }
 
-.credits-list {
-  margin: 3rem 0 1rem;
-  border-top: 1px solid var(--ink);
-}
-
-.credit {
-  display: grid;
-  grid-template-columns: 3rem minmax(0, 1fr);
-  align-items: center;
-  gap: 1rem;
-  padding: 1.5rem 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.credit-year {
-  color: var(--muted);
-  font-size: 0.68rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.credit strong,
-.credit small {
-  display: block;
-}
-
-.credit strong {
-  font-family: var(--serif);
-  font-size: clamp(1.55rem, 2.2vw, 2.3rem);
-  font-weight: 400;
-  line-height: 1.1;
-}
-
-.credit small {
-  max-width: 45rem;
-  margin-top: 0.35rem;
-  color: var(--muted);
-  font-size: 0.68rem;
-  letter-spacing: 0.06em;
-  line-height: 1.55;
-  text-transform: uppercase;
-}
-
 .page-content h2 {
   margin: 4rem 0 1.25rem;
   font-family: var(--serif);
@@ -712,53 +669,99 @@ textarea:focus {
   font-style: italic;
 }
 
-.notes-list {
+.page-content .year-list {
+  min-width: 0;
   margin: 3rem 0 1rem;
-  border-top: 1px solid var(--ink);
 }
 
-.notes-list a {
+.year-list > li {
+  padding: 0;
+}
+
+.year-list-row {
   display: grid;
-  grid-template-columns: 3rem 1fr auto;
+  grid-template-columns: minmax(3rem, max-content) minmax(0, 1fr);
   align-items: center;
   gap: 1rem;
   padding: 1.5rem 0;
-  border-bottom: 1px solid var(--line);
 }
 
-.notes-list strong,
-.notes-list small {
-  display: block;
+a.year-list-row {
+  grid-template-columns: minmax(3rem, max-content) minmax(0, 1fr) auto;
 }
 
-.notes-list strong {
+.year-list-content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.year-list-title {
+  margin: 0;
   font-family: var(--serif);
   font-size: clamp(1.55rem, 2.2vw, 2.3rem);
   font-weight: 400;
   line-height: 1.1;
 }
 
-.notes-list small,
-.note-type {
+.year-list-description,
+.year-list-year {
   color: var(--muted);
   font-size: 0.68rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
-.notes-list small {
+.year-list-description {
+  display: block;
   max-width: 38rem;
   margin-top: 0.35rem;
   line-height: 1.55;
 }
 
-.notes-list a:hover strong {
-  color: var(--accent);
-  font-style: italic;
+a.year-list-row:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
 }
 
-.notes-list a:hover .role-arrow {
-  transform: translate(0.2rem, -0.2rem);
+@media (hover: hover) {
+  a.year-list-row:hover .year-list-title {
+    color: var(--accent);
+  }
+
+  a.year-list-row:hover .role-arrow {
+    transform: translate(0.2rem, -0.2rem);
+  }
+}
+
+.page-content .media-grid {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+}
+
+.media-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.media-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: var(--surface);
+}
+
+.media-card h2 {
+  margin: 0.85rem 0 0.3rem;
+  line-height: 1.15;
+}
+
+.media-card p {
+  margin: 0;
+  color: var(--muted);
 }
 
 .page-action {
@@ -859,8 +862,11 @@ textarea:focus {
 
 .timeline-location {
   margin-bottom: 0.5rem;
+}
+
+.page-content .event-location {
   color: var(--moss);
-  font-size: 0.75rem !important;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -868,10 +874,15 @@ textarea:focus {
 
 .timeline-with {
   margin: -0.1rem 0 0.6rem;
+}
+
+.page-content .event-detail {
   color: var(--muted);
   font-family: var(--serif);
-  font-size: 0.95rem !important;
+  font-size: 0.95rem;
+  letter-spacing: normal;
   line-height: 1.4;
+  text-transform: none;
 }
 
 .timeline-with span {
@@ -1219,6 +1230,10 @@ textarea:focus {
     width: calc(100% - 28px);
   }
 
+  .site-nav {
+    inset-inline: -14px;
+  }
+
   .about-layout {
     gap: 2.25rem;
   }
@@ -1227,16 +1242,6 @@ textarea:focus {
     width: 100vw;
     max-width: none;
     margin-left: calc(50% - 50vw);
-  }
-
-  .credit {
-    grid-template-columns: 3rem 0.9rem minmax(0, 1fr);
-    gap: 0.55rem;
-    padding: 1.25rem 0;
-  }
-
-  .credit-year {
-    font-size: 1.05rem;
   }
 
   .home-hero {
@@ -1318,14 +1323,22 @@ textarea:focus {
     align-items: start;
   }
 
-  .role-links a,
-  .notes-list a,
-  .credits-list .credit {
+  .role-links a {
     grid-template-columns: 2rem 1fr auto;
   }
 
-  .credits-list .credit {
-    grid-template-columns: 2rem minmax(0, 1fr);
+  .year-list-row {
+    grid-template-columns: minmax(2.15rem, max-content) minmax(0, 1fr);
+    gap: 0.75rem;
+    padding-block: 1.25rem;
+  }
+
+  a.year-list-row {
+    grid-template-columns: minmax(2.15rem, max-content) minmax(0, 1fr) auto;
+  }
+
+  .page-content .media-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .timeline-event {
