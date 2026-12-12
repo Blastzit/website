@@ -34,7 +34,22 @@
     referrerpolicy="strict-origin-when-cross-origin"
     allow="encrypted-media; picture-in-picture"
     allowfullscreen></iframe>
-  <h2>{{ video.title | escape }}</h2>
+  <h2 class="media-title">{{ video.title | escape }}</h2>
+  {% assign venue = video.venue | strip %}
+  {% assign recorded_date = video.date | strip %}
+  {% assign collaborators = video.with | strip %}
+  {% if venue != "" or recorded_date != "" %}
+  <p class="event-location">
+    {{ venue | escape -}}
+    {%- if venue != "" and recorded_date != "" %} · {% endif -%}
+    {%- if recorded_date != "" -%}
+    <time datetime="{{ recorded_date | date: '%Y-%m-%d' }}">{{ recorded_date | date: "%-d %B %Y" }}</time>
+    {%- endif %}
+  </p>
+  {% endif %}
+  {% if collaborators != "" %}
+  <p class="event-detail"><span class="event-detail-label">With</span> {{ collaborators | escape }}</p>
+  {% endif %}
   {% if video.description and video.description != "" %}
   <p>{{ video.description | escape }}</p>
   {% endif %}

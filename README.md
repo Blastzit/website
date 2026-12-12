@@ -74,12 +74,15 @@ Use `pages` to pick one or both Theatre pages, `company` for the producing compa
 
 ## Media videos
 
-Replace the empty `[]` in `_data/media.yml` with your first entry. Add further entries in the order you want them shown.
+Add entries to `_data/media.yml` in the order you want them shown.
 
 ```yaml
 - title: Recital at Milton Court
   youtube: "https://www.youtube.com/watch?v=VIDEO_ID"
+  date: 2026-06-02
+  venue: Milton Court Concert Hall
+  with: "Performer Name, cello"
   description: An optional caption.
 ```
 
-Paste an individual video's YouTube watch or share URL into `youtube`. The video needs to allow embedding. You can omit `description`.
+Paste an individual video's YouTube watch or share URL into `youtube`. The video needs to allow embedding. The recording `date` (in `YYYY-MM-DD` format), `venue`, `with` (collaborators) and `description` are optional.

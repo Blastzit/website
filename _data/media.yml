@@ -1,5 +1,16 @@
 # Add videos in display order. For example:
 # - title: Recital at Milton Court
 #   youtube: "https://www.youtube.com/watch?v=VIDEO_ID"
+#   date: 2026-06-02
+#   venue: Milton Court Concert Hall
+#   with: "Performer Name, cello"
 #   description: An optional caption.
-[]
+
+- title: "Ravel: Miroirs"
+  youtube: "https://youtu.be/PnghGlHcMmw"
+  date: 2026-06-02
+  venue: Milton Court Concert Hall
+- title: "Prokofiev: Piano Sonata in B-flat major, Op. 84"
+  youtube: "https://youtu.be/F1ZY_7aGl3Q"
+  date: 2026-06-02
+  venue: Milton Court Concert Hall
